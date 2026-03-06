@@ -5,7 +5,7 @@
 
 ***
 
-### Configuration Steps:
+### Configuration Steps
 <img width="1500" height="200" alt="image" src="https://github.com/user-attachments/assets/9a571ad1-c6d8-4f4c-9794-4fd51b2a99f8" />
 
 1. Identify inside (internal network) and outside (public network) NAT-ing interface
