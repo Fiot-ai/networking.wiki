@@ -55,7 +55,7 @@
 
 ***
 
-## NAT Port Forwarding aka Static PAT
+## NAT Port Forwarding
 - Allows you to map a specific port on a public IP address to a specific port on an internal host. NAT port forwarding is commmnly used to publish internal services to the internet. For example, it allows internet users to reach internal web servers or forward different ports to different internal devices. 
 - Public IP + Port -> Private IP + Port i.e, 203.0.113.5:80 -> 192.168.1.10:80
   - So when someone on the internet goes to http://203.0.113.5, the router forwards the traffic to 192.168.1.10
