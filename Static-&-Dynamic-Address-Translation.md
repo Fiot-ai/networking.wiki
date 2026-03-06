@@ -33,6 +33,10 @@
 3. Although you can create a NAT pool with just a single IP address for all internal hosts to use, however, an alternative method would be to point all hosts to use the desired outside interface's IP address
    - The command below uses the outside interface 'G2' as the IP address that all internal hosts will be NAT'ed to
    - <img width="700" height="40" alt="image" src="https://github.com/user-attachments/assets/0ecefcd5-f040-40d6-8d0d-fea8ffe5e621" />
+4. Verify NAT overload using `show ip nat translations`
+   - The output below shows the same outside IP address being used by two internal hosts. Notice that the IPs remain the same for both hosts, but each host is using a different Port ID
+   - <img width="1200" height="150" alt="image" src="https://github.com/user-attachments/assets/3b8c7251-5b1b-4f59-8447-d06c1a0e82db" />
+
 
 
 
