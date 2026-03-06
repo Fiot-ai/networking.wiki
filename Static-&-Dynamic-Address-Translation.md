@@ -1,10 +1,11 @@
 # NAT & PAT
+## Intro to NAT
 * Router in the middle 'hides' the real address/port info of the user reaching out to the public internet by taking it's IP address and/or port information and 'translating' it to be referenced by the public.
 <img width="2000" height="350" alt="image" src="https://github.com/user-attachments/assets/9f0d182e-fab2-4938-ae81-c67432a39ea3" />
 
 ***
 
-## NAT Configuration Steps:
+### Configuration Steps:
 <img width="1500" height="200" alt="image" src="https://github.com/user-attachments/assets/9a571ad1-c6d8-4f4c-9794-4fd51b2a99f8" />
 
 1. Identify inside (internal network) and outside (public network) NAT-ing interface
@@ -26,8 +27,9 @@
 
 ***
 
-## NAT Overload Configuration Steps:
+## NAT Overload:
 - NAT Overload allows all internal hosts to use a single outside IP address
+### Configuration Steps
 1. Configure inside & outside interfaces
 2. Create an ACL that will define the IP addresses that will be allowed through this NAT translation
 3. Although you can create a NAT pool with just a single IP address for all internal hosts to use, however, an alternative method would be to point all hosts to use the desired outside interface's IP address
@@ -51,7 +53,20 @@
 | Inside | Real Private Host | NAT Public IP |
 | Outside | External Host as seen internally | Real External Host |
 
+***
 
+## NAT Port Forwarding aka Static PAT
+- Allows you to map a specific port on a public IP address to a specific port on an internal host. NAT port forwarding is commmnly used to publish internal services to the internet. For example, it allows internet users to reach internal web servers or forward different ports to different internal devices. 
+- Public IP + Port -> Private IP + Port i.e, 203.0.113.5:80 -> 192.168.1.10:80
+  - So when someone on the internet goes to http://203.0.113.5, the router forwards the traffic to 192.168.1.10
+### Configuration Steps
+1. Define inside & outside interfaces
+2. Configure port forwarding: `ip nat inside source static tcp 192.168.1.10 22 203.0.113.5 2222`
+   - tcp = protocol
+   - 192.168.1.10 = inside host
+   - 22 = inside port
+   - 203.0.113.5 = public IP
+   - 2222 = outside port
 
 
 
