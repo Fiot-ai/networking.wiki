@@ -1,6 +1,6 @@
 # NAT & PAT
 * Router in the middle 'hides' the real address/port info of the user reaching out to the public internet by taking it's IP address and/or port information and 'translating' it to be referenced by the public.
-<img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/9f0d182e-fab2-4938-ae81-c67432a39ea3" />
+<img width="2000" height="350" alt="image" src="https://github.com/user-attachments/assets/9f0d182e-fab2-4938-ae81-c67432a39ea3" />
 
 ***
 
