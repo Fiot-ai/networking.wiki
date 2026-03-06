@@ -34,8 +34,24 @@
    - The command below uses the outside interface 'G2' as the IP address that all internal hosts will be NAT'ed to
    - <img width="700" height="40" alt="image" src="https://github.com/user-attachments/assets/0ecefcd5-f040-40d6-8d0d-fea8ffe5e621" />
 4. Verify NAT overload using `show ip nat translations`
-   - The output below shows the same outside IP address being used by two internal hosts. Notice that the IPs remain the same for both hosts, but each host is using a different Port ID
+   - The output below shows the same outside IP address being used by two internal hosts. Notice that the IPs remain the same for both hosts, but each host is using a different Port ID on the outside interface
    - <img width="1200" height="150" alt="image" src="https://github.com/user-attachments/assets/3b8c7251-5b1b-4f59-8447-d06c1a0e82db" />
+- NOTE: 
+   - Inside vs Outside
+     - Inside = your network
+     - Outside = external network
+   - Local vs Global
+     - Local = original/private address
+     - Global = translated/public address
+
+- <img width="700" height="250" alt="image" src="https://github.com/user-attachments/assets/b0560db6-e1ad-4466-9ad2-d97ff4b91371" />
+
+| NAT Address Types | Local | Global|
+|----------|----------|----------|
+| Inside | Real Private Host | NAT Public IP |
+| Outside | External Host as seen internally | Real External Host |
+
+
 
 
 
