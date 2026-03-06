@@ -24,6 +24,16 @@
    - `show ip nat translations`
    - <img width="1544" height="172" alt="image" src="https://github.com/user-attachments/assets/4b43a096-007e-4281-b120-4a535dfac662" />
 
+***
+
+## NAT Overload Configuration Steps:
+- NAT Overload allows all internal hosts to use a single outside IP address
+1. Configure inside & outside interfaces
+2. Create an ACL that will define the IP addresses that will be allowed through this NAT translation
+3. Although you can create a NAT pool with just a single IP address for all internal hosts to use, however, an alternative method would be to point all hosts to use the desired outside interface's IP address
+   - The command below uses the outside interface 'G2' as the IP address that all internal hosts will be NAT'ed to
+   - <img width="700" height="40" alt="image" src="https://github.com/user-attachments/assets/0ecefcd5-f040-40d6-8d0d-fea8ffe5e621" />
+
 
 
 
