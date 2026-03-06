@@ -1,6 +1,6 @@
 # NAT & PAT
 * Router in the middle 'hides' the real address/port info of the user reaching out to the public internet by taking it's IP address and/or port information and 'translating' it to be referenced by the public.
-<img width="2000" height="450" alt="image" src="https://github.com/user-attachments/assets/9f0d182e-fab2-4938-ae81-c67432a39ea3" />
+<img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/9f0d182e-fab2-4938-ae81-c67432a39ea3" />
 
 ***
 
@@ -8,18 +8,18 @@
 <img width="1899" height="364" alt="image" src="https://github.com/user-attachments/assets/9a571ad1-c6d8-4f4c-9794-4fd51b2a99f8" />
 
 1. Identify inside (internal network) and outside (public network) NAT-ing interface
-   - <img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/fde4e639-157d-4a5a-8ba8-99071764bea8" />
+   - <img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/fde4e639-157d-4a5a-8ba8-99071764bea8" />
 2. Create IP NAT pool to be used for outside access
    - The address pool should account for the number of devices on your internal network that would need to communicate with the public internet. If the address pool is too small, then only some devices will be translated and reachable across the public internet. The rest will not be translated to a public IP and their will be unreachable to/from the outside network.
    - In the example below, only 10 addresses (.100-109) are avaiable so only 10 internal devices will be able to be translated out to the outside network. If an 11th device were to come online, then it would be unreachable to/from the outside network. 
    - NOTE: The prefix length must match the prefix-length of the outside interface. 
-   - <img width="1369" height="42" alt="image" src="https://github.com/user-attachments/assets/6a6c635f-0bb9-4c8e-a2bd-a12cd9f584af" />
+   - <img width="1369" height="60" alt="image" src="https://github.com/user-attachments/assets/6a6c635f-0bb9-4c8e-a2bd-a12cd9f584af" />
 3. Create an ACL that will define the IP addresses that will be allowed through this NAT translation
    - In the example below, the internal host space is 192.168.10.0/24 and so a standard ACL has been created to allow that subnet and implicitly deny all other subnets from NAT-ing. 
    - NOTE: A standard ACL is sufficient for this scenario since we are only filtering on the source address
-   - <img width="993" height="33" alt="image" src="https://github.com/user-attachments/assets/c52e584b-7719-4492-933d-c00d71531f8a" />
+   - <img width="993" height="60" alt="image" src="https://github.com/user-attachments/assets/c52e584b-7719-4492-933d-c00d71531f8a" />
 4. Tie the NAT pool to the ACL
-   - <img width="961" height="38" alt="image" src="https://github.com/user-attachments/assets/574f60ff-7637-4d68-912d-81183bc370b7" />
+   - <img width="961" height="60" alt="image" src="https://github.com/user-attachments/assets/574f60ff-7637-4d68-912d-81183bc370b7" />
 5. Verify translations are working
    - `show ip nat translations`
    - <img width="1544" height="172" alt="image" src="https://github.com/user-attachments/assets/4b43a096-007e-4281-b120-4a535dfac662" />
