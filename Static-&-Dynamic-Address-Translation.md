@@ -5,7 +5,7 @@
 ***
 
 ## NAT Configuration Steps:
-<img width="1899" height="364" alt="image" src="https://github.com/user-attachments/assets/9a571ad1-c6d8-4f4c-9794-4fd51b2a99f8" />
+<img width="1899" height="300" alt="image" src="https://github.com/user-attachments/assets/9a571ad1-c6d8-4f4c-9794-4fd51b2a99f8" />
 
 1. Identify inside (internal network) and outside (public network) NAT-ing interface
    - <img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/fde4e639-157d-4a5a-8ba8-99071764bea8" />
