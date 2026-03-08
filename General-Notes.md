@@ -1,0 +1,1 @@
+- Create a lab that focuses on NAT/PAT, VRRP/HSRP/GLBP with IP SLA tracking (i.e. a path goes down, VRRP object tracking is enabled and decrements the priority of the router and a backup router becomes the master), & NTP/PTP
